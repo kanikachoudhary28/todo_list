@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo list</title>
+    <link rel="stylesheet" href="todolist.css">
+</head>
+<body>
+    <div class="container">
+
+<h2>To-Do List</h2>
+<div>
+<input type="text" id="taskInput" class="input" placeholder="Enter task">
+<input type="datetime-local" id="reminderTime" class="input1" />
+<button onclick="addTask()" id="add">Add</button>
+
+<button onclick="addTask()" style="display:none" id="update">Update</button>
+
+<ol id="taskList"></ol>
+
+</div>
+</div>
+    <script src="todolist.js"></script>
+</body>
+</html>
