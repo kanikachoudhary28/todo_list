@@ -46,7 +46,8 @@ padding: 40px 0;
 .container{
     background:white;
     padding:25px;
-    width:800px;
+    width:90%;
+    max-width: 800px;
     border-radius:20px;
     box-shadow:0 8px 20px rgba(255,182,193,0.5);
     text-align:center;
@@ -121,4 +122,46 @@ li{
 }
 li:hover{
     background:pink;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px; /* Mobile par thoda kam padding taaki space bache */
+    }
+
+    .container {
+        padding: 15px; /* Container ke andar ki spacing thodi kam */
+    }
+
+    /* Input boxes ko mobile par poori chauwdai (full width) de dete hain */
+    .input {
+        width: 100%;
+        margin-bottom: 10px; /* Ek ke neeche ek aane par gap ke liye */
+    }
+
+    .input1 {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    /* Add/Submit button bhi full width ho jaye taaki click karna aasan ho */
+    button {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    /* List items ke andar ke buttons mobile par chchhote aur sahi fit ho jayein */
+    li {
+        grid-template-columns: 1fr; /* Sab kuch ek ke neeche ek aa jaye */
+        text-align: center;
+        gap: 10px;
+    }
+
+    .actions {
+        justify-content: center; /* Buttons center mein aa jayein */
+        width: 100%;
+    }
+
+    .actions button {
+        width: auto; /* List ke andar wale buttons full width na hon */
+    }
 }
